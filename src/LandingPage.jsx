@@ -45,7 +45,7 @@ export default function HeroSection() {
               />
             </div>
 
-            <button className="w-full sm:w-auto bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm px-6 py-3.5 rounded-xl transition-colors shadow-md shadow-indigo-200 flex items-center justify-center space-x-2">
+            <button className="w-full sm:w-auto bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm px-6 py-3.5 rounded-xl transition-colors shadow-md shadow-indigo-200 flex items-center justify-center space-x-2 cursor-pointer">
               <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
               </svg>
@@ -67,7 +67,7 @@ export default function HeroSection() {
             />
             <div className="absolute bottom-6 left-6 right-6 bg-white/90 backdrop-blur-md p-4 rounded-2xl shadow-xl flex items-center justify-between border border-white/40">
               <div className="text-left">
-                <h3 className="font-bold text-slate-900 text-lg">Kitchen Lane Club</h3>
+                <h3 className="font-bold text-slate-900 text-lg">Paddles Pals Club</h3>
                 <p className="text-xs text-slate-500 font-medium">Balamban, Cebu</p>
               </div>
               <div className="text-right">
