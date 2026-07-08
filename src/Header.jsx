@@ -2,83 +2,39 @@ import React from 'react';
 
 const Header = ({ title = 'Pickleball Booking', links = [
   { to: '/', label: 'Home' },
-  { to: '/courts', label: 'Courts' },
-  { to: '/book', label: 'Bookings' },
-  { to: '/contact', label: 'Contact' },
+  { to: '/bookings', label: 'Bookings' },
+  { to: '/contactUs', label: 'Contact Us' },
 ] }) => {
   return (
-    <header style={styles.header}>
-      <div style={styles.container}>
-        <div style={styles.brand}>
-          <div style={styles.logo} aria-hidden>
+    <header className="bg-gradient-to-r from-[#6282cc] to-[#0b2545] text-white shadow-[0_2px_6px_rgba(2,6,23,0.3)] sticky top-0 z-50">
+      <div className="w-[92%] max-w-[1100px] mx-auto flex items-center justify-between py-1.5"> {/* Reduced py-3 to py-1.5 */}
+        
+        <div className="flex items-center gap-3">
+          
+          <div className="w-8 h-8 rounded-md bg-white/10 flex items-center justify-center text-base" aria-hidden>
             🏓
           </div>
-          <h1 style={styles.title}>{title}</h1>
+          <div className="text-lg font-semibold m-0">{title}</div>
         </div>
 
         <nav>
-          <ul style={styles.navList}>
+          <ul className="list-none flex items-center gap-4 m-0 p-0">
             {links.map((l) => (
-              <li key={l.to} style={styles.navItem}>
-                <a href={l.to} style={styles.link}>
+              <li key={l.to}>
+                <a 
+                  href={l.to} 
+                  className="text-white/90 no-underline text-xs px-2 py-1 rounded-md hover:bg-white/10 transition-colors"
+                >
                   {l.label}
                 </a>
               </li>
             ))}
           </ul>
         </nav>
+        
       </div>
     </header>
   );
-};
-
-const styles = {
-  header: {
-    background: 'linear-gradient(90deg, #6282cc, #0b2545)',
-    color: '#fff',
-    padding: '12px 0',
-    boxShadow: '0 2px 6px rgba(2,6,23,0.3)',
-    position: 'sticky',
-    top: 0,
-    zIndex: 50,
-  },
-  container: {
-    width: '92%',
-    maxWidth: 1100,
-    margin: '0 auto',
-    display: 'flex',
-    alignItems: 'center',
-    justifyContent: 'space-between'
-  },
-  brand: { display: 'flex', alignItems: 'center', gap: 12 },
-  logo: {
-    width: 44,
-    height: 44,
-    borderRadius: 8,
-    background: 'rgba(255,255,255,0.06)',
-    display: 'flex',
-    alignItems: 'center',
-    justifyContent: 'center',
-    fontSize: 20
-  },
-  title: { fontSize: 18, margin: 0, fontWeight: 600 },
-  navList: {
-    listStyle: 'none',
-    display: 'flex',
-    gap: 18,
-    margin: 0,
-    padding: 0,
-    alignItems: 'center',
-    hover:"rgba(255,255,255,0.1)"
-  },
-  navItem: {},
-  link: {
-    color: 'rgba(255,255,255,0.9)',
-    textDecoration: 'none',
-    fontSize: 14,
-    padding: '6px 10px',
-    borderRadius: 6
-  }
 };
 
 export default Header;
