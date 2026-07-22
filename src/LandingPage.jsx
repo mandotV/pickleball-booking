@@ -45,7 +45,7 @@ export default function HeroSection() {
               />
             </div>
 
-            <button className="w-full sm:w-auto bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm px-6 py-3.5 rounded-xl transition-colors shadow-md shadow-indigo-200 flex items-center justify-center space-x-2 cursor-pointer">
+            <button className="w-full sm:w-auto bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm px-6 py-3.5 rounded-xl transition-colors shadow-md shadow-indigo-200 flex items-center justify-center space-x-2 cursor-pointer" >
               <svg xmlns="http://www.w3.org/2000/svg" className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}>
                 <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
               </svg>

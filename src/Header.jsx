@@ -4,6 +4,7 @@ const Header = ({ title = 'Pickleball Booking', links = [
   { to: '/', label: 'Home' },
   { to: '/bookings', label: 'Bookings' },
   { to: '/contactUs', label: 'Contact Us' },
+  { to: '/login', label: 'Login' },
 ] }) => {
   return (
     <header className="bg-gradient-to-r from-[#6282cc] to-[#0b2545] text-white shadow-[0_2px_6px_rgba(2,6,23,0.3)] sticky top-0 z-50">
