@@ -1,41 +1,33 @@
-import React from 'react';
+import { Navbar, Nav, Container } from "react-bootstrap";
+import "bootstrap/dist/css/bootstrap.min.css";
+import "./css/Header.css";
 
-const Header = ({ title = 'Pickleball Booking', links = [
-  { to: '/', label: 'Home' },
-  { to: '/bookings', label: 'Bookings' },
-  { to: '/contactUs', label: 'Contact Us' },
-  { to: '/login', label: 'Login' },
-] }) => {
+export default function Header() {
+  const path = typeof window !== "undefined" ? window.location.pathname : "";
+
   return (
-    <header className="bg-gradient-to-r from-[#6282cc] to-[#0b2545] text-white shadow-[0_2px_6px_rgba(2,6,23,0.3)] sticky top-0 z-50">
-      <div className="w-[92%] max-w-[1100px] mx-auto flex items-center justify-between py-1.5"> {/* Reduced py-3 to py-1.5 */}
-        
-        <div className="flex items-center gap-3">
-          
-          <div className="w-8 h-8 rounded-md bg-white/10 flex items-center justify-center text-base" aria-hidden>
-            🏓
-          </div>
-          <div className="text-lg font-semibold m-0">{title}</div>
-        </div>
+    <Navbar expand="sm" sticky="top" variant="dark" className="klc-header">
+      <Container className="klc-container">
+        <Navbar.Brand href="/" className="d-flex align-items-center gap-2">
+          <span className="klc-title">Kitchen Lane Club</span>
+        </Navbar.Brand>
 
-        <nav>
-          <ul className="list-none flex items-center gap-4 m-0 p-0">
-            {links.map((l) => (
-              <li key={l.to}>
-                <a 
-                  href={l.to} 
-                  className="text-white/90 no-underline text-xs px-2 py-1 rounded-md hover:bg-white/10 transition-colors"
-                >
-                  {l.label}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </nav>
-        
-      </div>
-    </header>
+        <Navbar.Toggle aria-controls="klc-nav" className="klc-toggler" />
+
+        <Navbar.Collapse id="klc-nav">
+          <Nav className="ms-auto align-items-sm-center gap-2 gap-sm-3 pt-3 pt-sm-0">
+            <Nav.Link
+              href="/calendar"
+              className={`klc-link ${path === "/calendar" ? "active" : ""}`}
+            >
+              Calendar
+            </Nav.Link>
+            <Nav.Link href="/booking" className="klc-cta">
+              Book a court
+            </Nav.Link>
+          </Nav>
+        </Navbar.Collapse>
+      </Container>
+    </Navbar>
   );
-};
-
-export default Header;
+}

@@ -1,0 +1,276 @@
+:root {
+  --klc-mist: #e4eeeb;
+  --klc-sage: #a9cdbb;
+  --klc-teal: #3f9583;
+  --klc-forest: #133b36;
+  --klc-danger: #b3362f;
+}
+
+.klc-book-section {
+  background: var(--klc-mist);
+  padding: 2rem 0 3rem;
+  min-height: 70vh;
+}
+
+.klc-book-container {
+  max-width: 680px;
+}
+
+.klc-book-card {
+  background: #fff;
+  border: 1px solid rgba(19, 59, 54, 0.12);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 6px 24px rgba(19, 59, 54, 0.08);
+}
+
+.klc-book-title {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--klc-forest);
+  margin: 0 0 1.25rem;
+}
+
+/* ---------- Fields ---------- */
+.klc-field {
+  border: 0;
+  padding: 0;
+  margin: 0 0 1.25rem;
+  min-width: 0;
+}
+
+.klc-label {
+  display: block;
+  float: none;
+  width: auto;
+  padding: 0;
+  margin: 0 0 0.4rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--klc-forest);
+}
+
+.klc-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.klc-row > .klc-field {
+  flex: 1 1 200px;
+}
+
+.klc-input {
+  width: 100%;
+  padding: 0.6rem 0.85rem;
+  font-size: 1rem;
+  color: var(--klc-forest);
+  background: #fff;
+  border: 1.5px solid rgba(19, 59, 54, 0.25);
+  border-radius: 10px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.klc-input:focus {
+  outline: none;
+  border-color: var(--klc-teal);
+  box-shadow: 0 0 0 3px rgba(63, 149, 131, 0.25);
+}
+
+.klc-input.is-invalid {
+  border-color: var(--klc-danger);
+}
+
+.klc-date {
+  max-width: 220px;
+}
+
+.klc-error {
+  margin-top: 0.35rem;
+  font-size: 0.85rem;
+  color: var(--klc-danger);
+}
+
+/* ---------- Court segmented control ---------- */
+.klc-segment {
+  display: inline-flex;
+  border: 1.5px solid rgba(19, 59, 54, 0.25);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.klc-seg-btn {
+  min-width: 52px;
+  padding: 0.55rem 0;
+  border: 0;
+  background: #fff;
+  color: var(--klc-forest);
+  font-weight: 600;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.klc-seg-btn + .klc-seg-btn {
+  border-left: 1.5px solid rgba(19, 59, 54, 0.15);
+}
+
+.klc-seg-btn:hover {
+  background: rgba(169, 205, 187, 0.4);
+}
+
+.klc-seg-btn.is-active {
+  background: var(--klc-forest);
+  color: var(--klc-mist);
+}
+
+/* ---------- Player stepper ---------- */
+.klc-stepper {
+  display: inline-flex;
+  align-items: center;
+  border: 1.5px solid rgba(19, 59, 54, 0.25);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.klc-step-btn {
+  width: 44px;
+  height: 42px;
+  border: 0;
+  background: #fff;
+  color: var(--klc-forest);
+  font-size: 1.25rem;
+  line-height: 1;
+  transition: background 0.15s ease;
+}
+
+.klc-step-btn:hover:not(:disabled) {
+  background: rgba(169, 205, 187, 0.4);
+}
+
+.klc-step-btn:disabled {
+  color: rgba(19, 59, 54, 0.3);
+}
+
+.klc-step-value {
+  min-width: 48px;
+  text-align: center;
+  font-weight: 700;
+  color: var(--klc-forest);
+}
+
+/* ---------- Time slots ---------- */
+.klc-slots {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 0.5rem;
+}
+
+.klc-slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 0.55rem 0.4rem;
+  background: #fff;
+  color: var(--klc-forest);
+  border: 1.5px solid var(--klc-sage);
+  border-radius: 10px;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.klc-slot-time {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.klc-slot-note {
+  font-size: 0.72rem;
+}
+
+.klc-slot:hover:not(:disabled) {
+  background: rgba(169, 205, 187, 0.4);
+  border-color: var(--klc-teal);
+}
+
+.klc-slot.is-active {
+  background: var(--klc-forest);
+  border-color: var(--klc-forest);
+  color: var(--klc-mist);
+}
+
+.klc-slot:disabled {
+  background: rgba(19, 59, 54, 0.05);
+  border-color: rgba(19, 59, 54, 0.12);
+  color: rgba(19, 59, 54, 0.45);
+  text-decoration: line-through;
+  cursor: not-allowed;
+}
+
+.klc-slot:disabled .klc-slot-note {
+  text-decoration: none;
+}
+
+/* ---------- Submit ---------- */
+.klc-submit {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--klc-forest);
+  color: var(--klc-mist);
+  font-weight: 600;
+  font-size: 1rem;
+  transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.klc-submit:hover {
+  background: var(--klc-teal);
+  color: #fff;
+}
+
+/* ---------- Confirmation ---------- */
+.klc-confirm-list {
+  margin: 0 0 1.5rem;
+}
+
+.klc-confirm-list > div {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid rgba(19, 59, 54, 0.12);
+}
+
+.klc-confirm-list dt {
+  font-weight: 500;
+  color: rgba(19, 59, 54, 0.7);
+}
+
+.klc-confirm-list dd {
+  margin: 0;
+  font-weight: 600;
+  color: var(--klc-forest);
+}
+
+/* ---------- Focus ---------- */
+.klc-seg-btn:focus-visible,
+.klc-step-btn:focus-visible,
+.klc-slot:focus-visible,
+.klc-submit:focus-visible {
+  outline: 3px solid var(--klc-teal);
+  outline-offset: 2px;
+}
+
+@media (max-width: 480px) {
+  .klc-book-card {
+    padding: 1.1rem;
+  }
+  .klc-slots {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
