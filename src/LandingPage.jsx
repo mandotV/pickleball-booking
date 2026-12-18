@@ -64,12 +64,18 @@ export default function LandingPage() {
               </span>
             </h1>
 
-            <div className="klc-hero-actions">
+            {/* <div className="klc-hero-actions">
               <a href="/reservation" className="klc-hero-cta">
                 Book a court
               </a>
               <a href="/calendar" className="klc-hero-link">
                 See the calendar
+              </a>
+            </div> */}
+
+            <div className="klc-hero-actions">
+              <a href="/message" className="klc-hero-cta">
+                Message Us
               </a>
             </div>
           </Col>

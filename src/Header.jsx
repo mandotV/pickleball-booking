@@ -22,7 +22,7 @@ export default function Header() {
             >
               Calendar
             </Nav.Link>
-            <Nav.Link href="/booking" className="klc-cta">
+            <Nav.Link href="/reservation" className="klc-cta">
               Book a court
             </Nav.Link>
           </Nav>
